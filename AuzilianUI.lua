@@ -228,7 +228,7 @@ function Auzilian:CreateWindow(options)
         }, self.TabsBar)
         corner(tabButton, 7)
 
-        local tab = {Page = page, Button = tabButton}
+        local tab = {Page = page, Button = tabButton, Library = self.Library}
         table.insert(self.Tabs, tab)
 
         tabButton.MouseButton1Click:Connect(function()
